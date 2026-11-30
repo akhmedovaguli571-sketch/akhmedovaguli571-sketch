@@ -1,16 +1,28 @@
-## Hi there 👋
+🌸 About Me
 
-<!--
-**akhmedovaguli571-sketch/akhmedovaguli571-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 I'm currently studying **AI Convergence**
+- 🤖 Passionate about **Artificial Intelligence**
+- 💻 Interested in **Software Development**
+- 🌱 Always learning and exploring new technologies
+- 🚀 Dreaming big and building my future through code
+- ✨ Believe in continuous learning and creativity
 
-Here are some ideas to get you started:
+### 🛠️ Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence 🤖
+- Programming 💻
+- Technology & Innovation 🌐
+- Software Development 🚀
+
+### 🎯 My Goals
+
+- 📚 Improve my programming skills
+- 🧠 Explore the world of AI
+- 💡 Build creative projects
+- 🌍 Become a skilled IT professional
+
+
+### ⚡ A Little Motivation
+
+> "Learning today, building tomorrow." ✨
+
